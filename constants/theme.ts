@@ -1,41 +1,42 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
 import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#FFFFFF',
+    background: '#0D0D12',
+    tint: '#8B5CF6',
+    icon: '#6B6B7A',
+    tabIconDefault: '#6B6B7A',
+    tabIconSelected: '#8B5CF6',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#FFFFFF',
+    background: '#0D0D12',
+    tint: '#8B5CF6',
+    icon: '#6B6B7A',
+    tabIconDefault: '#6B6B7A',
+    tabIconSelected: '#8B5CF6',
   },
+};
+
+export const NocturnalColors = {
+  bg: '#0D0D12',
+  surface: '#16161E',
+  surface2: '#1E1E28',
+  accent: '#8B5CF6',
+  accentDim: '#6D45C8',
+  text: '#FFFFFF',
+  textMuted: '#6B6B7A',
+  textSub: '#9A9AA8',
+  border: '#2A2A35',
+  green: '#4ADE80',
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
