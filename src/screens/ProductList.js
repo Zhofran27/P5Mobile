@@ -192,7 +192,7 @@ const styles = StyleSheet.create({
     alignItems: 'flex-end',
   },
   cardName: { fontSize: 16, fontWeight: '700', color: C.text, flex: 1 },
-  cardPrice: { fontSize: 18, fontWeight: '700', color: C.text },
+  cardPrice: { fontSize: 16, fontWeight: '700', color: C.text },
 
   featuredBanner: {
     backgroundColor: C.surface2,

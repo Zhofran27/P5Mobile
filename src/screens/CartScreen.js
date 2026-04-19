@@ -49,7 +49,7 @@ export default function CartScreen() {
         <View style={styles.emptyWrap}>
           <Text style={styles.emptyIcon}>🛍</Text>
           <Text style={styles.emptyTitle}>Your selection is empty.</Text>
-          <Text style={styles.emptySub}>Add items from the atelier to begin.</Text>
+          <Text style={styles.emptySub}>Find a scent that defines you.</Text>
         </View>
       </SafeAreaView>
     );
